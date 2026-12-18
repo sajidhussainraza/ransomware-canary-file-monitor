@@ -1,0 +1,94 @@
+{
+  "directory": "examples/demo-folder",
+  "canaries_total": 10,
+  "canaries_changed": 6,
+  "changed_ratio": 0.6,
+  "score": 0,
+  "verdict": "LIKELY_ENCRYPTION_IN_PROGRESS",
+  "findings": [
+    {
+      "kind": "modified",
+      "target": "canary-00-operations-summary.docx",
+      "detail": "hash changed (size 3268 -> 2048 bytes)",
+      "deduction": 30
+    },
+    {
+      "kind": "entropy_jump",
+      "target": "canary-00-operations-summary.docx",
+      "detail": "entropy 4.36 -> 7.91 (consistent with encryption or compression)",
+      "deduction": 15
+    },
+    {
+      "kind": "modified",
+      "target": "canary-01-operations-summary.xlsx",
+      "detail": "hash changed (size 3268 -> 2048 bytes)",
+      "deduction": 30
+    },
+    {
+      "kind": "entropy_jump",
+      "target": "canary-01-operations-summary.xlsx",
+      "detail": "entropy 4.36 -> 7.90 (consistent with encryption or compression)",
+      "deduction": 15
+    },
+    {
+      "kind": "modified",
+      "target": "canary-02-operations-summary.pdf",
+      "detail": "hash changed (size 3267 -> 2048 bytes)",
+      "deduction": 0
+    },
+    {
+      "kind": "entropy_jump",
+      "target": "canary-02-operations-summary.pdf",
+      "detail": "entropy 4.36 -> 7.90 (consistent with encryption or compression)",
+      "deduction": 15
+    },
+    {
+      "kind": "modified",
+      "target": "canary-03-operations-summary.txt",
+      "detail": "hash changed (size 3267 -> 2048 bytes)",
+      "deduction": 0
+    },
+    {
+      "kind": "entropy_jump",
+      "target": "canary-03-operations-summary.txt",
+      "detail": "entropy 4.36 -> 7.90 (consistent with encryption or compression)",
+      "deduction": 15
+    },
+    {
+      "kind": "modified",
+      "target": "canary-04-operations-summary.jpg",
+      "detail": "hash changed (size 3267 -> 2048 bytes)",
+      "deduction": 0
+    },
+    {
+      "kind": "entropy_jump",
+      "target": "canary-04-operations-summary.jpg",
+      "detail": "entropy 4.36 -> 7.91 (consistent with encryption or compression)",
+      "deduction": 0
+    },
+    {
+      "kind": "modified",
+      "target": "canary-05-operations-summary.docx",
+      "detail": "hash changed (size 3268 -> 2048 bytes)",
+      "deduction": 0
+    },
+    {
+      "kind": "entropy_jump",
+      "target": "canary-05-operations-summary.docx",
+      "detail": "entropy 4.36 -> 7.91 (consistent with encryption or compression)",
+      "deduction": 0
+    },
+    {
+      "kind": "ransom_note",
+      "target": "README_RESTORE_FILES.txt",
+      "detail": "filename matches a known ransom-note pattern",
+      "deduction": 30
+    },
+    {
+      "kind": "suspicious_extension",
+      "target": "invoice.pdf.locked",
+      "detail": "extension .locked is associated with ransomware-encrypted files",
+      "deduction": 10
+    }
+  ]
+}

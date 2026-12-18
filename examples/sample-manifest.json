@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "canaries": [
+    {
+      "name": "canary-00-operations-summary.docx",
+      "sha256": "ef449f7f5944aef01d1957c7130023bef6449ba6f68080b98deda6ae86ca0f16",
+      "size": 3268,
+      "entropy": 4.3575
+    },
+    {
+      "name": "canary-01-operations-summary.xlsx",
+      "sha256": "7f9eef9cab83e93340c32a75dc7d1783412bae52a735b841dbd60953a8873783",
+      "size": 3268,
+      "entropy": 4.3584
+    },
+    {
+      "name": "canary-02-operations-summary.pdf",
+      "sha256": "4ee67ddf40a1d61f04ebf9d4b0f6f59d08119b3866a1a9df5113245cdbb3d584",
+      "size": 3267,
+      "entropy": 4.3572
+    },
+    {
+      "name": "canary-03-operations-summary.txt",
+      "sha256": "63ca6a7d3a087b8158ec637182ceee5c69b774533f4112ef1aa58e64e6d82aef",
+      "size": 3267,
+      "entropy": 4.3569
+    },
+    {
+      "name": "canary-04-operations-summary.jpg",
+      "sha256": "5fb1997f8f0f4c7b85b15a3cbafffef7333f0359c8e0ed154d57d85a9ade4025",
+      "size": 3267,
+      "entropy": 4.36
+    },
+    {
+      "name": "canary-05-operations-summary.docx",
+      "sha256": "0274964c0a4bcffe2f604b555ff87921cae0d1c7e9d2c54a75e1d0a7729cbaa6",
+      "size": 3268,
+      "entropy": 4.3575
+    },
+    {
+      "name": "canary-06-operations-summary.xlsx",
+      "sha256": "3374efc7d42bced8a2395940c7fc5354737693ab64ed3c360618c90e32c83283",
+      "size": 3268,
+      "entropy": 4.3584
+    },
+    {
+      "name": "canary-07-operations-summary.pdf",
+      "sha256": "d1a49ff05152044364e17bf15b7a0d3ed186ca5e5d53938c335f8da4b582b00a",
+      "size": 3267,
+      "entropy": 4.3572
+    },
+    {
+      "name": "canary-08-operations-summary.txt",
+      "sha256": "ced005b4ffa9d214af231bb6f731ac73aa1ce78f427a4c129ca0398841de4284",
+      "size": 3267,
+      "entropy": 4.3569
+    },
+    {
+      "name": "canary-09-operations-summary.jpg",
+      "sha256": "efbc93e48fa864b85fb2c722696fe1726bd17c139305c3b7d20af9e38f266b92",
+      "size": 3267,
+      "entropy": 4.36
+    }
+  ]
+}

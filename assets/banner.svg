@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <rect width="1280" height="320" fill="#0b1f3a"/>
+  <rect y="300" width="1280" height="20" fill="#f5a623"/>
+  <text x="64" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Ransomware Canary File Monitor</text>
+  <text x="64" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#c9d8ee">Decoy files that trip the alarm when mass encryption starts</text>
+  <text x="64" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#f5a623">Cyber Legends | AI Security and Red Teaming | Lahore</text>
+</svg>

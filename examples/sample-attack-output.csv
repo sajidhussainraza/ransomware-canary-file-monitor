@@ -1,0 +1,15 @@
+kind,target,detail,deduction
+modified,canary-00-operations-summary.docx,hash changed (size 3268 -> 2048 bytes),30
+entropy_jump,canary-00-operations-summary.docx,entropy 4.36 -> 7.91 (consistent with encryption or compression),15
+modified,canary-01-operations-summary.xlsx,hash changed (size 3268 -> 2048 bytes),30
+entropy_jump,canary-01-operations-summary.xlsx,entropy 4.36 -> 7.90 (consistent with encryption or compression),15
+modified,canary-02-operations-summary.pdf,hash changed (size 3267 -> 2048 bytes),0
+entropy_jump,canary-02-operations-summary.pdf,entropy 4.36 -> 7.90 (consistent with encryption or compression),15
+modified,canary-03-operations-summary.txt,hash changed (size 3267 -> 2048 bytes),0
+entropy_jump,canary-03-operations-summary.txt,entropy 4.36 -> 7.90 (consistent with encryption or compression),15
+modified,canary-04-operations-summary.jpg,hash changed (size 3267 -> 2048 bytes),0
+entropy_jump,canary-04-operations-summary.jpg,entropy 4.36 -> 7.91 (consistent with encryption or compression),0
+modified,canary-05-operations-summary.docx,hash changed (size 3268 -> 2048 bytes),0
+entropy_jump,canary-05-operations-summary.docx,entropy 4.36 -> 7.91 (consistent with encryption or compression),0
+ransom_note,README_RESTORE_FILES.txt,filename matches a known ransom-note pattern,30
+suspicious_extension,invoice.pdf.locked,extension .locked is associated with ransomware-encrypted files,10
